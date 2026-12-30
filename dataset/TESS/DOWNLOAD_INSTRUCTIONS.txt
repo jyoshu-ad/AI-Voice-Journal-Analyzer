@@ -1,0 +1,20 @@
+TESS - Toronto Emotional Speech Set
+===================================
+
+Official Download URL:
+https://tspace.library.utoronto.ca/handle/1807/24487
+
+How to add this dataset:
+1. Download the TESS audio archive from University of Toronto TSpace.
+2. Extract the speaker-emotion folders (`OAF_*`, `YAF_*`) containing `.wav` files inside `dataset/TESS/`.
+3. Expected filename/folder format:
+   `OAF_happy/OAF_back_happy.wav` or `YAF_pleasant_surprised/YAF_back_ps.wav`
+
+Emotion labels:
+- angry                 -> Angry
+- disgust               -> Disgust
+- fear                  -> Fearful
+- happy                 -> Happy
+- neutral               -> Neutral
+- ps / pleasant_surprise -> Surprised
+- sad                   -> Sad

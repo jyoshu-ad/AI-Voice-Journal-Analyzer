@@ -1,0 +1,9 @@
+# Optional heavy local AI dependencies (install only for local PyTorch/Whisper/Transformers).
+# On Windows environments with Application Control or on Streamlit Community Cloud free tier,
+# use `requirements.txt` alone and configure an optional HF_TOKEN for cloud STT/NLP.
+-r requirements.txt
+openai-whisper>=20240930
+torch>=2.4.0
+transformers>=4.46.0
+huggingface_hub>=0.26.0
+safetensors>=0.4.5

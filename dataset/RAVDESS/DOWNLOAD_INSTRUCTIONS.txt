@@ -1,0 +1,23 @@
+RAVDESS - Ryerson Audio-Visual Database of Emotional Speech and Song
+=================================================================
+
+Official Download URL:
+https://zenodo.org/records/1188976
+
+How to add this dataset:
+1. Download `Audio_Speech_Actors_01-24.zip` (and optionally `Audio_Song_Actors_01-24.zip`).
+2. Extract the archive directly into this folder (`dataset/RAVDESS/`).
+   Nested folders like `Actor_01/`, `Actor_02/`, ..., `Actor_24/` are fully supported.
+3. Expected filename format:
+   `modality-vocal_channel-emotion-intensity-statement-repetition-actor.wav`
+   Example: `03-01-05-01-02-01-12.wav` (Angry, Actor 12)
+
+Emotion codes:
+- 01 = neutral  -> Neutral
+- 02 = calm     -> Calm
+- 03 = happy    -> Happy
+- 04 = sad      -> Sad
+- 05 = angry    -> Angry
+- 06 = fearful  -> Fearful
+- 07 = disgust  -> Disgust
+- 08 = surprised -> Surprised

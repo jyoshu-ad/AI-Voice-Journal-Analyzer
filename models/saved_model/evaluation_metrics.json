@@ -1,0 +1,400 @@
+{
+  "trained_at": "2026-12-30 06:23:44",
+  "model_key": "svm",
+  "model_name": "Support Vector Machine (RBF SVM)",
+  "feature_schema_version": "ser_v1",
+  "feature_count": 191,
+  "sample_rate": 16000,
+  "apply_noise_reduction": false,
+  "split_strategy": "RAVDESS: Speaker-Independent (GroupShuffleSplit) | TESS: Stratified (2 speaker(s))",
+  "speaker_overlap_count": 2,
+  "exclude_sample_only": true,
+  "small_dataset_warnings": [],
+  "split_counts": {
+    "train": 2719,
+    "validation": 660,
+    "test": 860
+  },
+  "datasets_used": {
+    "TESS": 2800,
+    "RAVDESS": 1439
+  },
+  "class_distribution": {
+    "Sad": 592,
+    "Angry": 592,
+    "Fearful": 592,
+    "Disgust": 592,
+    "Surprised": 592,
+    "Happy": 591,
+    "Neutral": 496,
+    "Calm": 192
+  },
+  "class_imbalance_note": "Class imbalance detected: Sad (592) vs Calm (192). Balanced class/sample weighting was applied during training.",
+  "speaker_count": 26,
+  "extraction_error_count": 0,
+  "validation_metrics": {
+    "accuracy": 0.8591,
+    "precision_macro": 0.8489,
+    "recall_macro": 0.8515,
+    "f1_macro": 0.849,
+    "precision_weighted": 0.864,
+    "recall_weighted": 0.8591,
+    "f1_weighted": 0.8604,
+    "labels": [
+      "Angry",
+      "Calm",
+      "Disgust",
+      "Fearful",
+      "Happy",
+      "Neutral",
+      "Sad",
+      "Surprised"
+    ],
+    "confusion_matrix": [
+      [
+        85,
+        1,
+        2,
+        2,
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        24,
+        0,
+        2,
+        0,
+        1,
+        5,
+        0
+      ],
+      [
+        4,
+        0,
+        80,
+        0,
+        1,
+        0,
+        7,
+        0
+      ],
+      [
+        5,
+        0,
+        0,
+        78,
+        3,
+        0,
+        5,
+        1
+      ],
+      [
+        2,
+        3,
+        0,
+        4,
+        77,
+        3,
+        0,
+        3
+      ],
+      [
+        0,
+        3,
+        0,
+        1,
+        0,
+        70,
+        2,
+        0
+      ],
+      [
+        1,
+        5,
+        3,
+        7,
+        0,
+        2,
+        74,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        2,
+        4,
+        1,
+        4,
+        79
+      ]
+    ],
+    "per_class": [
+      {
+        "emotion": "Angry",
+        "precision": 0.8673,
+        "recall": 0.9239,
+        "f1_score": 0.8947,
+        "support": 92
+      },
+      {
+        "emotion": "Calm",
+        "precision": 0.6667,
+        "recall": 0.75,
+        "f1_score": 0.7059,
+        "support": 32
+      },
+      {
+        "emotion": "Disgust",
+        "precision": 0.9302,
+        "recall": 0.8696,
+        "f1_score": 0.8989,
+        "support": 92
+      },
+      {
+        "emotion": "Fearful",
+        "precision": 0.8125,
+        "recall": 0.8478,
+        "f1_score": 0.8298,
+        "support": 92
+      },
+      {
+        "emotion": "Happy",
+        "precision": 0.9059,
+        "recall": 0.837,
+        "f1_score": 0.8701,
+        "support": 92
+      },
+      {
+        "emotion": "Neutral",
+        "precision": 0.9091,
+        "recall": 0.9211,
+        "f1_score": 0.915,
+        "support": 76
+      },
+      {
+        "emotion": "Sad",
+        "precision": 0.7475,
+        "recall": 0.8043,
+        "f1_score": 0.7749,
+        "support": 92
+      },
+      {
+        "emotion": "Surprised",
+        "precision": 0.9518,
+        "recall": 0.8587,
+        "f1_score": 0.9029,
+        "support": 92
+      }
+    ],
+    "sample_count": 660
+  },
+  "test_metrics": {
+    "accuracy": 0.8174,
+    "precision_macro": 0.8398,
+    "recall_macro": 0.8004,
+    "f1_macro": 0.8111,
+    "precision_weighted": 0.8487,
+    "recall_weighted": 0.8174,
+    "f1_weighted": 0.8236,
+    "labels": [
+      "Angry",
+      "Calm",
+      "Disgust",
+      "Fearful",
+      "Happy",
+      "Neutral",
+      "Sad",
+      "Surprised"
+    ],
+    "confusion_matrix": [
+      [
+        104,
+        1,
+        5,
+        0,
+        2,
+        0,
+        7,
+        1
+      ],
+      [
+        0,
+        24,
+        0,
+        0,
+        1,
+        3,
+        12,
+        0
+      ],
+      [
+        2,
+        1,
+        97,
+        1,
+        0,
+        0,
+        18,
+        1
+      ],
+      [
+        0,
+        2,
+        0,
+        102,
+        3,
+        1,
+        11,
+        1
+      ],
+      [
+        0,
+        0,
+        2,
+        6,
+        96,
+        1,
+        13,
+        2
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        0,
+        87,
+        11,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        5,
+        2,
+        2,
+        108,
+        0
+      ],
+      [
+        2,
+        0,
+        3,
+        8,
+        5,
+        2,
+        15,
+        85
+      ]
+    ],
+    "per_class": [
+      {
+        "emotion": "Angry",
+        "precision": 0.963,
+        "recall": 0.8667,
+        "f1_score": 0.9123,
+        "support": 120
+      },
+      {
+        "emotion": "Calm",
+        "precision": 0.7273,
+        "recall": 0.6,
+        "f1_score": 0.6575,
+        "support": 40
+      },
+      {
+        "emotion": "Disgust",
+        "precision": 0.9065,
+        "recall": 0.8083,
+        "f1_score": 0.8546,
+        "support": 120
+      },
+      {
+        "emotion": "Fearful",
+        "precision": 0.8361,
+        "recall": 0.85,
+        "f1_score": 0.843,
+        "support": 120
+      },
+      {
+        "emotion": "Happy",
+        "precision": 0.8807,
+        "recall": 0.8,
+        "f1_score": 0.8384,
+        "support": 120
+      },
+      {
+        "emotion": "Neutral",
+        "precision": 0.9062,
+        "recall": 0.87,
+        "f1_score": 0.8878,
+        "support": 100
+      },
+      {
+        "emotion": "Sad",
+        "precision": 0.5538,
+        "recall": 0.9,
+        "f1_score": 0.6857,
+        "support": 120
+      },
+      {
+        "emotion": "Surprised",
+        "precision": 0.9444,
+        "recall": 0.7083,
+        "f1_score": 0.8095,
+        "support": 120
+      }
+    ],
+    "sample_count": 860
+  },
+  "leaderboard": [
+    {
+      "model_key": "svm",
+      "model_name": "Support Vector Machine (RBF SVM)",
+      "val_accuracy": 0.8591,
+      "val_f1_macro": 0.849,
+      "val_f1_weighted": 0.8604
+    },
+    {
+      "model_key": "mlp",
+      "model_name": "Neural Network (MLP Classifier)",
+      "val_accuracy": 0.8455,
+      "val_f1_macro": 0.8444,
+      "val_f1_weighted": 0.85
+    },
+    {
+      "model_key": "softmax",
+      "model_name": "Balanced Softmax Regression (SciPy)",
+      "val_accuracy": 0.8303,
+      "val_f1_macro": 0.8238,
+      "val_f1_weighted": 0.8315
+    },
+    {
+      "model_key": "et",
+      "model_name": "Extra Trees (Balanced)",
+      "val_accuracy": 0.8303,
+      "val_f1_macro": 0.8206,
+      "val_f1_weighted": 0.8309
+    },
+    {
+      "model_key": "rf",
+      "model_name": "Random Forest (Balanced)",
+      "val_accuracy": 0.8318,
+      "val_f1_macro": 0.8166,
+      "val_f1_weighted": 0.8321
+    },
+    {
+      "model_key": "gnb",
+      "model_name": "Gaussian Naive Bayes",
+      "val_accuracy": 0.6894,
+      "val_f1_macro": 0.6873,
+      "val_f1_weighted": 0.707
+    }
+  ],
+  "model_path": "C:\\Users\\jyoth\\OneDrive\\Desktop\\AI_Voice_Journal_Analyzer\\models\\saved_model\\ser_model.joblib"
+}

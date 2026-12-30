@@ -1,0 +1,20 @@
+CREMA-D - Crowd-sourced Emotional Multimodal Actors Dataset
+===========================================================
+
+Official Download URL:
+https://github.com/CheyneyComputerScience/CREMA-D
+
+How to add this dataset:
+1. Download the `AudioWAV` audio files from the repository (or via its linked release/archive).
+2. Extract the `.wav` files directly into `dataset/CREMA-D/` or `dataset/CREMA-D/AudioWAV/`.
+3. Expected filename format:
+   `actor_sentence_emotion_intensity.wav`
+   Example: `1001_DFA_ANG_XX.wav` (Angry, Actor 1001)
+
+Emotion codes:
+- ANG -> Angry
+- DIS -> Disgust
+- FEA -> Fearful
+- HAP -> Happy
+- NEU -> Neutral
+- SAD -> Sad
